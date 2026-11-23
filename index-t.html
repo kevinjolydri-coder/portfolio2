@@ -5,6 +5,42 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Mon portfolio | Webmaster</title>
     <link rel="stylesheet" href="dist/output.css">
+    <style>
+        @keyframes spinCylinder {
+            from { transform: rotateY(0deg); }
+            to { transform: rotateY(360deg); }
+        }
+
+        .carousel-track {
+            animation: spinCylinder 28s linear infinite;
+        }
+
+        .carousel-scene:hover .carousel-track {
+            animation-play-state: paused;
+        }
+
+        .carousel-scene::before,
+        .carousel-scene::after {
+            content: "";
+            position: absolute;
+            left: -10%;
+            width: 120%;
+            height: 110px;
+            background-color: #f8fafc; /* Correspond au bg-slate-50 */
+            z-index: 10;
+            pointer-events: none;
+        }
+
+        .carousel-scene::before {
+            top: -85px;
+            border-radius: 0 0 50% 50%;
+        }
+
+        .carousel-scene::after {
+            bottom: -85px;
+            border-radius: 50% 50% 0 0;
+        }
+    </style>
 </head>
 <body class="bg-slate-50 text-slate-800 font-sans">
     <header class="bg-white shadow-sm px-8 py-4 flex flex-col md:flex-row justify-between items-center">
@@ -23,10 +59,10 @@
 
     <main class="max-w-5xl mx-auto px-6 py-12">
         <section class="hero bg-white p-8 md:p-12 rounded-2xl shadow-sm border border-slate-100 text-center">
-            <p class="surtitre text-xs font-bold tracking-widest text-blue-600 uppercase mb-4 underline md:text-decoration-style: solid underline decoration-3 underline-offset-8 ">
+            <p class="surtitre text-xs font-bold tracking-widest text-blue-600 uppercase mb-4 underline decoration-3 underline-offset-8">
                 WEB • DESIGN • COMMUNICATION
             </p>
-            <h1 class="text-4xl font-extrabold text-slate-900 capitalize mb-6 box-decoration-slice bg-linear-to-r from-indigo-600 to-blue-500 px-2 text-white">
+            <h1 class="text-4xl font-extrabold capitalize mb-6 box-decoration-slice bg-linear-to-r from-indigo-600 to-blue-500 px-2 text-white">
                 Mon portfolio
             </h1>
             <p class="introduction max-w-2xl mx-auto text-slate-600 leading-relaxed mb-4">
@@ -38,11 +74,67 @@
             <p class="signature italic text-slate-500 text-sm mb-8">
                 Un parcours atypique, une passion pour le numérique et l'envie de créer.
             </p>
-            <div class="flex flex-wrap justify-center gap-4">
+            <nav aria-label="Accès rapide" class="flex flex-wrap justify-center gap-4">
                 <a href="projet.html" class="btn">Mes projets</a>
                 <a href="competence.html" class="btn">Mes compétences</a>
-            </div>
+            </nav>
+        </section>
+
+        <!-- CARROUSEL SÉMANTIQUE (1 seule div technique + ul/li) -->
+        <section class="apercu-projets mt-16" aria-label="Aperçu visuel de mes réalisations">
+            <header class="text-center mb-6">
+                <h2 class="text-2xl font-bold text-slate-900 mb-2">Aperçu de mes créations</h2>
+                <p class="text-slate-600 text-sm">Survolez le carrousel pour mettre en pause</p>
+            </header>
+
+            <!-- Unique DIV de la page : caméra 3D et masque optique -->
+            <div class="carousel-scene relative w-full overflow-hidden flex justify-center items-center" style="height: 360px; perspective: 1000px;">
                 
+                <!-- Liste sémantique des projets -->
+                <ul class="carousel-track relative list-none p-0 m-0" style="width: 210px; height: 260px; transform-style: preserve-3d;">
+                    
+                    <li class="absolute inset-0 overflow-hidden shadow-lg" style="border-radius: 20px / 35px; backface-visibility: hidden; transform: rotateY(0deg) translateZ(360px);">
+                        <img src="https://picsum.photos/id/10/400/500" alt="Aperçu projet 1" class="w-full h-full object-cover block">
+                    </li>
+
+                    <li class="absolute inset-0 overflow-hidden shadow-lg" style="border-radius: 20px / 35px; backface-visibility: hidden; transform: rotateY(36deg) translateZ(360px);">
+                        <img src="https://picsum.photos/id/20/400/500" alt="Aperçu projet 2" class="w-full h-full object-cover block">
+                    </li>
+
+                    <li class="absolute inset-0 overflow-hidden shadow-lg" style="border-radius: 20px / 35px; backface-visibility: hidden; transform: rotateY(72deg) translateZ(360px);">
+                        <img src="https://picsum.photos/id/30/400/500" alt="Aperçu projet 3" class="w-full h-full object-cover block">
+                    </li>
+
+                    <li class="absolute inset-0 overflow-hidden shadow-lg" style="border-radius: 20px / 35px; backface-visibility: hidden; transform: rotateY(108deg) translateZ(360px);">
+                        <img src="https://picsum.photos/id/40/400/500" alt="Aperçu projet 4" class="w-full h-full object-cover block">
+                    </li>
+
+                    <li class="absolute inset-0 overflow-hidden shadow-lg" style="border-radius: 20px / 35px; backface-visibility: hidden; transform: rotateY(144deg) translateZ(360px);">
+                        <img src="https://picsum.photos/id/50/400/500" alt="Aperçu projet 5" class="w-full h-full object-cover block">
+                    </li>
+
+                    <li class="absolute inset-0 overflow-hidden shadow-lg" style="border-radius: 20px / 35px; backface-visibility: hidden; transform: rotateY(180deg) translateZ(360px);">
+                        <img src="https://picsum.photos/id/60/400/500" alt="Aperçu projet 6" class="w-full h-full object-cover block">
+                    </li>
+
+                    <li class="absolute inset-0 overflow-hidden shadow-lg" style="border-radius: 20px / 35px; backface-visibility: hidden; transform: rotateY(216deg) translateZ(360px);">
+                        <img src="https://picsum.photos/id/70/400/500" alt="Aperçu projet 7" class="w-full h-full object-cover block">
+                    </li>
+
+                    <li class="absolute inset-0 overflow-hidden shadow-lg" style="border-radius: 20px / 35px; backface-visibility: hidden; transform: rotateY(252deg) translateZ(360px);">
+                        <img src="https://picsum.photos/id/80/400/500" alt="Aperçu projet 8" class="w-full h-full object-cover block">
+                    </li>
+
+                    <li class="absolute inset-0 overflow-hidden shadow-lg" style="border-radius: 20px / 35px; backface-visibility: hidden; transform: rotateY(288deg) translateZ(360px);">
+                        <img src="https://picsum.photos/id/90/400/500" alt="Aperçu projet 9" class="w-full h-full object-cover block">
+                    </li>
+
+                    <li class="absolute inset-0 overflow-hidden shadow-lg" style="border-radius: 20px / 35px; backface-visibility: hidden; transform: rotateY(324deg) translateZ(360px);">
+                        <img src="https://picsum.photos/id/100/400/500" alt="Aperçu projet 10" class="w-full h-full object-cover block">
+                    </li>
+
+                </ul>
+            </div>
         </section>
 
         <section class="univers mt-16">
@@ -51,38 +143,35 @@
                 <p class="text-slate-600">Trois domaines pour imaginer et concevoir des projets numériques.</p>
             </header>
 
-            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
-                <article class="carte-univers bg-white p-6 rounded-b-lg border-t-4 border-blue-600 shadow-sm">
-                    <h3 class="text-lg font-bold text-slate-900 mb-2">Développement web</h3>
-                    <p class="text-slate-600 text-sm border-b border-indigo-500 pb-4">
-                        Apprendre à créer des sites web avec HTML et CSS.
-                    </p>
-                </article>
+            <ul class="grid grid-cols-1 md:grid-cols-3 gap-6 list-none p-0">
+                <li class="carte-univers bg-white p-6 rounded-b-lg border-t-4 border-blue-600 shadow-sm">
+                    <article>
+                        <h3 class="text-lg font-bold text-slate-900 mb-2">Développement web</h3>
+                        <p class="text-slate-600 text-sm border-b border-indigo-500 pb-4">
+                            Apprendre à créer des sites web avec HTML et CSS.
+                        </p>
+                    </article>
+                </li>
 
-                <article class="carte-univers bg-white p-6 rounded-b-lg border-t-4 border-purple-600 shadow-sm">
-                    <h3 class="text-lg font-bold text-slate-900 mb-2">Design graphique et audiovisuel</h3>
-                    <p class="text-slate-600 text-sm border-b border-indigo-500 pb-4">
-                        Création graphique, retouche photo et montage vidéo avec les outils Adobe.
-                    </p>
-                </article>
+                <li class="carte-univers bg-white p-6 rounded-b-lg border-t-4 border-purple-600 shadow-sm">
+                    <article>
+                        <h3 class="text-lg font-bold text-slate-900 mb-2">Design graphique et audiovisuel</h3>
+                        <p class="text-slate-600 text-sm border-b border-indigo-500 pb-4">
+                            Création graphique, retouche photo et montage vidéo avec les outils Adobe.
+                        </p>
+                    </article>
+                </li>
 
-                <article class="carte-univers bg-white p-6 rounded-b-lg border-t-4 border-emerald-600 shadow-sm">
-                    <h3 class="text-lg font-bold text-slate-900 mb-2">Communication numérique</h3>
-                    <p class="text-slate-600 text-sm border-b border-indigo-500 pb-4">
-                        Création de contenus pour les réseaux sociaux, stratégie digitale et référencement SEO.
-                    </p>
-                </article>
-                
-            </div>
+                <li class="carte-univers bg-white p-6 rounded-b-lg border-t-4 border-emerald-600 shadow-sm">
+                    <article>
+                        <h3 class="text-lg font-bold text-slate-900 mb-2">Communication numérique</h3>
+                        <p class="text-slate-600 text-sm border-b border-indigo-500 pb-4">
+                            Création de contenus pour les réseaux sociaux, stratégie digitale et référencement SEO.
+                        </p>
+                    </article>
+                </li>
+            </ul>
         </section>
-   <div class="flex justify-center">
-    <img 
-        src="./images/max.jpg" 
-        alt="Portrait" 
-        class="w-64 h-64 object-cover rounded-full shadow-md mask-alpha mask-r-from-black mask-r-from-70% mask-r-to-transparent"
-        
-    >
-</div>
     </main>
 
     <footer class="footer bg-slate-900 text-slate-400 text-center py-6 mt-16 rounded-t-xl">
