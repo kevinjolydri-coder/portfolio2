@@ -1,49 +1,69 @@
 <!DOCTYPE html>
 <html lang="fr">
 
+<!-- ========== EN-TÊTE DU DOCUMENT (infos pour le navigateur) ========== -->
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Mes compétences | Kevin Joly</title>
+    <!-- Description affichée par les moteurs de recherche -->
+    <meta name="description" content="Compétences de Kevin Joly en développement web, design graphique et communication numérique.">
+    <title>Mes compétences - Kevin Joly | Mon portfolio</title>
+    <!-- Feuille de style -->
     <link rel="stylesheet" href="css/style.css">
 </head>
 
 <body>
+
+    <!-- ========== HEADER : logo + menu ========== -->
     <header>
-        <h1>Mes compétences</h1>
-      <nav>
+        <p class="logo">Mon portfolio</p>
+
+        <!-- Menu de navigation -->
+        <nav aria-label="Navigation principale">
             <ul>
                 <li><a href="index.html">Accueil</a></li>
                 <li><a href="CV.html">CV</a></li>
                 <li><a href="projet.html">Projet</a></li>
-                <li><a href="competence.html">Mes compétences</a></li>
+                <!-- aria-current indique la page actuelle -->
+                <li><a href="competence.html" aria-current="page">Mes compétences</a></li>
                 <li><a href="contact.html">Contact</a></li>
-                <li><a href="https://www.univ-littoral.fr/" target="_blank">Ulco</a></li>
+                <!-- Lien externe : s'ouvre dans un nouvel onglet -->
+                <li><a href="https://www.univ-littoral.fr/" target="_blank" rel="noopener noreferrer" aria-label="Ulco (s'ouvre dans un nouvel onglet)">Ulco</a></li>
             </ul>
         </nav>
     </header>
 
-
+    <!-- ========== CONTENU PRINCIPAL ========== -->
     <main>
+
+        <!-- Titre de la page -->
+        <h1>Mes compétences</h1>
+
+        <!-- ----- Section 1 : Développement web ----- -->
         <section>
             <h2>Développement web</h2>
             <ul class="liste-competences">
+                <!-- HTML5 -->
                 <li class="debutant">
                     <img src="images/html5.png" alt="" width="24" height="24">
                     <span><strong>HTML5 :</strong> débutant, apprentissage de la structure des pages web</span>
                 </li>
+                <!-- CSS3 -->
                 <li class="debutant">
                     <img src="images/css3.png" alt="" width="24" height="24">
                     <span><strong>CSS3 :</strong> débutant, apprentissage de la mise en forme des sites web</span>
                 </li>
+                <!-- JavaScript -->
                 <li class="debutant">
                     <img src="images/js.png" alt="" width="24" height="24">
-                    <span><strong>JavaScript :</strong> bases de l'interactivité web</span>
+                    <span><strong>JavaScript :</strong> débutant, bases de l'interactivité web</span>
                 </li>
+                <!-- VS Code -->
                 <li class="debutant">
                     <img src="images/vscode.png" alt="" width="24" height="24">
                     <span><strong>VS Code :</strong> débutant, apprentissage de l'édition et de l'organisation du code</span>
                 </li>
+                <!-- WordPress -->
                 <li>
                     <img src="images/wordpress.png" alt="" width="24" height="24">
                     <span><strong>WordPress :</strong> création et gestion de sites vitrines</span>
@@ -51,21 +71,26 @@
             </ul>
         </section>
 
+        <!-- ----- Section 2 : Design graphique et audiovisuel ----- -->
         <section>
             <h2>Design graphique et audiovisuel</h2>
             <ul class="liste-competences">
+                <!-- Photoshop -->
                 <li>
                     <img src="images/photoshop.png" alt="" width="24" height="24">
                     <span><strong>Photoshop :</strong> retouche et traitement d'images</span>
                 </li>
+                <!-- Illustrator -->
                 <li>
                     <img src="images/illustrator.png" alt="" width="24" height="24">
                     <span><strong>Illustrator :</strong> création de logos et illustrations vectorielles</span>
                 </li>
+                <!-- InDesign -->
                 <li>
                     <img src="images/indesign.png" alt="" width="24" height="24">
                     <span><strong>InDesign :</strong> mise en page de documents</span>
                 </li>
+                <!-- Premiere Pro -->
                 <li>
                     <img src="images/premiere.png" alt="" width="24" height="24">
                     <span><strong>Premiere Pro :</strong> montage vidéo</span>
@@ -73,6 +98,7 @@
             </ul>
         </section>
 
+        <!-- ----- Section 3 : Communication numérique (sans icônes) ----- -->
         <section>
             <h2>Communication numérique</h2>
             <ul>
@@ -82,12 +108,15 @@
                 <li><strong>CapCut :</strong> montage vidéo pour les réseaux sociaux</li>
             </ul>
         </section>
+
     </main>
 
-    <footer>
-        <p>Contact : <a href="mailto:kevinjoly.dri@gmail.com">kevinjoly.dri@gmail.com</a> | <a href="tel:+33783411563">07.83.41.15.63</a></p>
+    <!-- ========== PIED DE PAGE ========== -->
+    <footer class="footer">
+        <!-- tel: appelle en un clic sur mobile, mailto: ouvre la messagerie -->
+        <p>Contact : <a href="mailto:kevinjoly.dri@gmail.com">kevinjoly.dri@gmail.com</a> | <a href="tel:+33783411563">07 83 41 15 63</a></p>
         <p>&copy; 2026 - Kevin Joly</p>
     </footer>
-</body>
 
+</body>
 </html>

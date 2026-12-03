@@ -1,38 +1,52 @@
 <!DOCTYPE html>
 <html lang="fr">
+
+<!-- ========== EN-TÊTE DU DOCUMENT (infos pour le navigateur) ========== -->
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Mes projets | Mon portfolio</title>
+    <!-- Description affichée par les moteurs de recherche -->
+    <meta name="description" content="Projets de Kevin Joly en création web, design graphique et communication numérique.">
+    <title>Mes projets - Kevin Joly | Mon portfolio</title>
+    <!-- Feuille de style -->
     <link rel="stylesheet" href="css/style.css">
 </head>
+
 <body>
+
+    <!-- ========== HEADER : logo + menu ========== -->
     <header>
         <p class="logo">Mon portfolio</p>
+
+        <!-- Menu de navigation -->
         <nav aria-label="Navigation principale">
             <ul>
                 <li><a href="index.html">Accueil</a></li>
                 <li><a href="CV.html">CV</a></li>
+                <!-- aria-current indique la page actuelle -->
                 <li><a href="projet.html" aria-current="page">Projet</a></li>
                 <li><a href="competence.html">Mes compétences</a></li>
                 <li><a href="contact.html">Contact</a></li>
-                <li><a href="https://www.univ-littoral.fr/" target="_blank" rel="noopener noreferrer">Ulco</a></li>
+                <!-- Lien externe : s'ouvre dans un nouvel onglet -->
+                <li><a href="https://www.univ-littoral.fr/" target="_blank" rel="noopener noreferrer" aria-label="Ulco (s'ouvre dans un nouvel onglet)">Ulco</a></li>
             </ul>
         </nav>
     </header>
 
+    <!-- ========== CONTENU PRINCIPAL ========== -->
     <main>
+
+        <!-- ----- Introduction ----- -->
         <section class="projets-intro">
             <h1>Mes projets</h1>
-            <p>
-                Découvrez mes réalisations en création web, design graphique et
-                communication numérique.
-            </p>
+            <p>Découvrez mes réalisations en création web, design graphique et communication numérique.</p>
         </section>
 
+        <!-- ----- Liste des projets ----- -->
         <section class="liste-projets">
             <h2 class="titre-realisations">Mes réalisations</h2>
 
+            <!-- Projet 1 : Portfolio web -->
             <article class="carte-projet">
                 <figure>
                     <img src="images/portfolio.png" alt="Capture d'écran de mon portfolio web">
@@ -42,34 +56,31 @@
                 <p>Création de mon site personnel.</p>
             </article>
 
+            <!-- Projet 2 : Identité visuelle Web Diffusion (pas encore d'image) -->
             <article class="carte-projet">
                 <h3>Identité visuelle — Web Diffusion</h3>
                 <p>Création d'une identité visuelle numérique.</p>
             </article>
 
+            <!-- Projet 3 : Support InDesign Serrurerie & Services -->
             <article class="carte-projet">
                 <figure>
                     <img src="images/vignette_indesign_page1.jpg" alt="Première page d'un support graphique réalisé avec InDesign">
-                    <figcaption>
-                        Aperçu de mon support de communication réalisé avec Adobe
-                        InDesign.
-                    </figcaption>
+                    <figcaption>Aperçu de mon support de communication réalisé avec Adobe InDesign.</figcaption>
                 </figure>
                 <h3>Création graphique — Serrurerie &amp; Services</h3>
-                <p>
-                    Réalisation d'un support de communication de deux pages avec Adobe
-                    InDesign. Travail sur la mise en page, la typographie et la
-                    hiérarchie visuelle.
-                </p>
-                <a href="documents/projet-indesign-serrurerie.pdf" target="_blank" rel="noopener noreferrer">
-                    Voir le projet PDF
-                </a>
+                <p>Réalisation d'un support de communication de deux pages avec Adobe InDesign. Travail sur la mise en page, la typographie et la hiérarchie visuelle.</p>
+                <!-- Lien vers le PDF : s'ouvre dans un nouvel onglet -->
+                <a href="documents/projet-indesign-serrurerie.pdf" target="_blank" rel="noopener noreferrer" aria-label="Voir le projet PDF (s'ouvre dans un nouvel onglet)">Voir le projet PDF</a>
             </article>
         </section>
+
     </main>
 
+    <!-- ========== PIED DE PAGE ========== -->
     <footer class="footer">
-        <p>&copy; 2026 Mon portfolio</p>
+        <p>&copy; 2026 - Kevin Joly | Mon portfolio</p>
     </footer>
+
 </body>
 </html>
