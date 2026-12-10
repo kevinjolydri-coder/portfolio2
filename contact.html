@@ -3,6 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Contactez Kevin Joly pour une proposition de stage, d'alternance ou de projet numérique.">
     <title>Contact - Kevin Joly | Mon portfolio</title>
     <link rel="stylesheet" href="css/style.css">
 </head>
@@ -16,7 +17,7 @@
                 <li><a href="projet.html">Projet</a></li>
                 <li><a href="competence.html">Mes compétences</a></li>
                 <li><a href="contact.html" aria-current="page">Contact</a></li>
-                <li><a href="https://www.univ-littoral.fr/" target="_blank" rel="noopener noreferrer">Ulco</a></li>
+                <li><a href="https://www.univ-littoral.fr/" target="_blank" rel="noopener noreferrer" aria-label="Ulco (s'ouvre dans un nouvel onglet)">Ulco</a></li>
             </ul>
         </nav>
     </header>
@@ -31,7 +32,7 @@
             <h2>Mes coordonnées</h2>
             <ul>
                 <li><strong>Localisation :</strong> Calais (62100)</li>
-                <li><strong>Téléphone :</strong> <a href="tel:+33783411563" class="lien-contact">07.83.41.15.63</a></li>
+                <li><strong>Téléphone :</strong> <a href="tel:+33783411563" class="lien-contact">07 83 41 15 63</a></li>
                 <li><strong>Email :</strong> <a href="mailto:kevinjoly.dri@gmail.com" class="lien-contact">kevinjoly.dri@gmail.com</a></li>
                 <li><strong>LinkedIn :</strong> Joly Kevin</li>
             </ul>
@@ -42,17 +43,17 @@
             <form class="form-contact" onsubmit="return false">
                 <div class="champ">
                     <label for="nom">Votre nom :</label>
-                    <input type="text" id="nom" name="nom" placeholder="Ex : Jean Dupont" required>
+                    <input type="text" id="nom" name="nom" placeholder="Ex : Jean Dupont" autocomplete="name" required>
                 </div>
 
                 <div class="champ">
                     <label for="email">Votre email :</label>
-                    <input type="email" id="email" name="email" placeholder="Ex : jean.dupont@email.com" required>
+                    <input type="email" id="email" name="email" placeholder="Ex : jean.dupont@email.com" autocomplete="email" required>
                 </div>
 
                 <div class="champ">
                     <label for="sujet">Sujet :</label>
-                    <input type="text" id="sujet" name="sujet" placeholder="Proposition de stage / Projet web" required>
+                    <input type="text" id="sujet" name="sujet" placeholder="Ex : Proposition de stage" required>
                 </div>
 
                 <div class="champ">

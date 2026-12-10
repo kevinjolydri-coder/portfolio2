@@ -1,14 +1,26 @@
 <!DOCTYPE html>
 <html lang="fr">
+
+<!-- ========== EN-TÊTE DU DOCUMENT (infos pour le navigateur) ========== -->
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Titre de la page | Mon portfolio</title>
+    <!-- À MODIFIER : description affichée par les moteurs de recherche -->
+    <meta name="description" content="Description de la page.">
+    <!-- À MODIFIER : titre affiché dans l'onglet du navigateur -->
+    <title>Titre de la page - Kevin Joly | Mon portfolio</title>
+    <!-- Feuille de style -->
     <link rel="stylesheet" href="css/style.css">
 </head>
+
 <body>
+
+    <!-- ========== HEADER : logo + menu ========== -->
     <header>
         <p class="logo">Mon portfolio</p>
+
+        <!-- Menu de navigation -->
+        <!-- À MODIFIER : ajouter aria-current="page" sur le lien de la page actuelle -->
         <nav aria-label="Navigation principale">
             <ul>
                 <li><a href="index.html">Accueil</a></li>
@@ -16,17 +28,34 @@
                 <li><a href="projet.html">Projet</a></li>
                 <li><a href="competence.html">Mes compétences</a></li>
                 <li><a href="contact.html">Contact</a></li>
-                <li><a href="https://www.univ-littoral.fr/" target="_blank" rel="noopener noreferrer">Ulco</a></li>
+                <!-- Lien externe : s'ouvre dans un nouvel onglet -->
+                <li><a href="https://www.univ-littoral.fr/" target="_blank" rel="noopener noreferrer" aria-label="Ulco (s'ouvre dans un nouvel onglet)">Ulco</a></li>
             </ul>
         </nav>
     </header>
 
+    <!-- ========== CONTENU PRINCIPAL ========== -->
     <main>
-        <!-- Contenu principal de la page -->
+
+        <!-- ----- Introduction ----- -->
+        <section>
+            <!-- À MODIFIER : un seul h1 par page -->
+            <h1>Titre de la page</h1>
+            <p>Texte d'introduction.</p>
+        </section>
+
+        <!-- ----- Section 1 ----- -->
+        <section>
+            <h2>Titre de la section</h2>
+            <p>Contenu de la section.</p>
+        </section>
+
     </main>
 
+    <!-- ========== PIED DE PAGE ========== -->
     <footer class="footer">
-        <p>&copy; 2026 Mon portfolio</p>
+        <p>&copy; 2026 - Kevin Joly | Mon portfolio</p>
     </footer>
+
 </body>
 </html>
