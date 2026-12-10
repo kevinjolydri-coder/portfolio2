@@ -7,7 +7,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <!-- Description affichée par les moteurs de recherche -->
     <meta name="description" content="Portfolio de Kevin Joly, étudiant Webmaster : projets web, design graphique et communication numérique.">
-    <title>Accueil - Kevin Joly | Mon portfolio</title>
+    <title>Mon portfolio | Webmaster</title>
     <!-- Feuille de style -->
     <link rel="stylesheet" href="css/style.css">
 </head>
@@ -26,8 +26,7 @@
                 <li><a href="cv.html">CV</a></li>
                 <li><a href="projet.html">Projet</a></li>
                 <li><a href="competence.html">Mes compétences</a></li>
-                <!-- aria-current indique la page actuelle -->
-                <li><a href="contact.html" aria-current="page">Contact</a></li>
+                <li><a href="contact.html">Contact</a></li>
                 <!-- Lien externe : s'ouvre dans un nouvel onglet -->
                 <li><a href="https://www.univ-littoral.fr/" target="_blank" rel="noopener noreferrer" aria-label="Ulco (s'ouvre dans un nouvel onglet)">Ulco</a></li>
             </ul>
@@ -37,66 +36,48 @@
     <!-- ========== CONTENU PRINCIPAL ========== -->
     <main>
 
-        <!-- ----- Introduction ----- -->
-        <section class="contact-intro">
-            <h1>Me contacter</h1>
-            <p>N'hésitez pas à me contacter pour toute proposition de stage, d'alternance ou de projet numérique.</p>
+        <!-- ----- Bannière d'accueil ----- -->
+        <section class="hero">
+            <p class="surtitre">WEB • DESIGN • COMMUNICATION</p>
+            <h1>Du numérique à la création, <span>mon parcours</span></h1>
+            <p class="introduction">
+                Passionné d'informatique depuis de nombreuses années, je développe
+                aujourd'hui mes compétences en création web, design graphique
+                et communication numérique. Mon parcours atypique nourrit ma créativité
+                et mon envie de concevoir des projets utiles et visuels.
+            </p>
+            <p class="signature">
+                Un parcours atypique, une passion pour le numérique et l'envie de créer.
+            </p>
+            <a href="projet.html" class="bouton">Découvrir mes projets</a>
         </section>
 
-        <!-- ----- Coordonnées ----- -->
-        <section id="coordonnees">
-            <h2>Mes coordonnées</h2>
-            <ul>
-                <li><strong>Localisation :</strong> Calais (62100)</li>
-                <!-- tel: permet d'appeler en un clic sur mobile -->
-                <li><strong>Téléphone :</strong> <a href="tel:+33783411563" class="lien-contact">07 83 41 15 63</a></li>
-                <!-- mailto: ouvre la messagerie -->
-                <li><strong>Email :</strong> <a href="mailto:kevinjoly.dri@gmail.com" class="lien-contact">kevinjoly.dri@gmail.com</a></li>
-                <li><strong>LinkedIn :</strong> Joly Kevin</li>
-            </ul>
-        </section>
+        <!-- ----- Mes trois univers ----- -->
+        <section class="univers">
+            <h2>Entre technologie et créativité</h2>
+            <p>Trois domaines pour imaginer et concevoir des projets numériques.</p>
 
-        <!-- ----- Formulaire de contact ----- -->
-        <section id="formulaire-contact">
-            <h2>Envoyer un message</h2>
-
-            <!-- onsubmit="return false" : le formulaire ne s'envoie pas (exercice) -->
-            <form class="form-contact" onsubmit="return false">
-
-                <!-- Champ : nom -->
-                <div class="champ">
-                    <label for="nom">Votre nom :</label>
-                    <input type="text" id="nom" name="nom" placeholder="Ex : Jean Dupont" autocomplete="name" required>
-                </div>
-
-                <!-- Champ : email (vérifie le format de l'adresse) -->
-                <div class="champ">
-                    <label for="email">Votre email :</label>
-                    <input type="email" id="email" name="email" placeholder="Ex : jean.dupont@email.com" autocomplete="email" required>
-                </div>
-
-                <!-- Champ : sujet -->
-                <div class="champ">
-                    <label for="sujet">Sujet :</label>
-                    <input type="text" id="sujet" name="sujet" placeholder="Ex : Proposition de stage" required>
-                </div>
-
-                <!-- Champ : message -->
-                <div class="champ">
-                    <label for="message">Votre message :</label>
-                    <textarea id="message" name="message" rows="5" placeholder="Écrivez votre message ici..." required></textarea>
-                </div>
-
-                <!-- Bouton d'envoi -->
-                <button type="submit" class="btn-competences">Envoyer le message</button>
-            </form>
+            <div class="cartes-univers">
+                <article class="carte-univers">
+                    <h3>Développement web</h3>
+                    <p>Apprendre à créer des sites web avec HTML et CSS.</p>
+                </article>
+                <article class="carte-univers">
+                    <h3>Design graphique et audiovisuel</h3>
+                    <p>Création graphique, retouche photo et montage vidéo avec les outils Adobe.</p>
+                </article>
+                <article class="carte-univers">
+                    <h3>Communication numérique</h3>
+                    <p>Création de contenus pour les réseaux sociaux, stratégie digitale et référencement SEO.</p>
+                </article>
+            </div>
         </section>
 
     </main>
 
     <!-- ========== PIED DE PAGE ========== -->
     <footer class="footer">
-        <p>&copy; 2026 - Kevin Joly | Calais (62100)</p>
+        <p>&copy; 2026 - Kevin Joly | Mon portfolio</p>
     </footer>
 
 </body>
