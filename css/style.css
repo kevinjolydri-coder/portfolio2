@@ -383,3 +383,8 @@ footer {
     grid-template-columns: 1fr;
   }
 }
+
+.actif {
+  background-color: #009fe3;
+  color: #ffffff;
+}
