@@ -1,24 +1,17 @@
 <!DOCTYPE html>
 <html lang="fr">
-
-<!-- ========== EN-TÊTE DU DOCUMENT (infos pour le navigateur) ========== -->
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <!-- Description affichée par les moteurs de recherche -->
     <meta name="description" content="Portfolio de Kevin Joly : création web, design graphique et communication numérique.">
     <title>Accueil - Kevin Joly | Mon portfolio</title>
-    <!-- Feuille de style -->
     <link rel="stylesheet" href="css/style.css">
 </head>
-
 <body>
 
-    <!-- ========== HEADER : logo + menu ========== -->
+    <!-- ========== EN-TÊTE : logo + menu ========== -->
     <header>
         <p class="logo">Mon portfolio</p>
-
-        <!-- Menu de navigation -->
         <nav aria-label="Navigation principale">
             <ul>
                 <!-- aria-current indique la page actuelle -->
@@ -27,7 +20,6 @@
                 <li><a href="projet.html">Projet</a></li>
                 <li><a href="competence.html">Mes compétences</a></li>
                 <li><a href="contact.html">Contact</a></li>
-                <!-- Lien externe : s'ouvre dans un nouvel onglet -->
                 <li><a href="https://www.univ-littoral.fr/" target="_blank" rel="noopener noreferrer" aria-label="Ulco (s'ouvre dans un nouvel onglet)">Ulco</a></li>
             </ul>
         </nav>
@@ -36,7 +28,6 @@
     <!-- ========== CONTENU PRINCIPAL ========== -->
     <main>
 
-        <!-- ----- Présentation ----- -->
         <section class="hero">
             <p class="surtitre">WEB • DESIGN • COMMUNICATION</p>
             <h1>Du numérique à la création, <span>mon parcours</span></h1>
@@ -52,31 +43,30 @@
             <a href="projet.html" class="bouton">Découvrir mes projets</a>
         </section>
 
-        <!-- ----- Mes domaines ----- -->
         <section class="univers">
             <h2>Entre technologie et créativité</h2>
             <p>Trois domaines pour imaginer et concevoir des projets numériques.</p>
 
-            <div class="cartes-univers">
-                <article class="carte-univers">
+            <ul class="cartes-univers">
+                <li class="carte-univers">
                     <h3>Développement web</h3>
                     <p>Apprendre à créer des sites web avec HTML et CSS.</p>
-                </article>
-                <article class="carte-univers">
+                </li>
+                <li class="carte-univers">
                     <h3>Design graphique et audiovisuel</h3>
                     <p>Création graphique, retouche photo et montage vidéo avec les outils Adobe.</p>
-                </article>
-                <article class="carte-univers">
+                </li>
+                <li class="carte-univers">
                     <h3>Communication numérique</h3>
                     <p>Création de contenus pour les réseaux sociaux, stratégie digitale et référencement SEO.</p>
-                </article>
-            </div>
+                </li>
+            </ul>
         </section>
 
     </main>
 
     <!-- ========== PIED DE PAGE ========== -->
-    <footer class="footer">
+    <footer>
         <p>&copy; 2026 - Kevin Joly | Calais (62100)</p>
     </footer>
 

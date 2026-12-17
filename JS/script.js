@@ -1,34 +1,26 @@
-// ===== On récupère les éléments de la page =====
-const main = document.querySelector("main");
-const listeli = document.querySelectorAll("main li");
-const listeImages = document.querySelectorAll("img");
-const image1 = listeImages[0];
+// ===== Éléments de la page =====
+const listeLi = document.querySelectorAll("main li");
 const compteur = document.querySelector("#compteur");
+const premiereImage = document.querySelector(".liste-competences img");
 
-// ===== Exercice de départ (désactivé avec //) =====
-// main.addEventListener('click', function () {
-//     for (let i = 0; i < listeli.length; i++) {
-//         listeli[i].style.backgroundColor = 'green';
-//     }
-// });
+// ===== Chaque compétence s'allume / s'éteint au clic =====
+for (let i = 0; i < listeLi.length; i++) {
+    listeLi[i].addEventListener("click", function () {
+        listeLi[i].classList.toggle("actif");
 
-// ===== Exercice B : chaque li s'allume / s'éteint au clic =====
-for (let i = 0; i < listeli.length; i++) {
-    listeli[i].addEventListener('click', function () {
-        listeli[i].classList.toggle('actif');
-
-        // NOUVEAU : on compte les li allumés
-        const nombre = document.querySelectorAll('.actif').length;
-
-        // NOUVEAU : on écrit le résultat dans le paragraphe
-        compteur.textContent = nombre + " compétence(s) sélectionnée(s)";
+        // On compte les compétences allumées et on affiche le résultat
+        const nombre = document.querySelectorAll(".actif").length;
+        // Pluriel à partir de 2 (0 et 1 au singulier en français)
+        const pluriel = nombre > 1 ? "s" : "";
+        compteur.textContent = nombre + " compétence" + pluriel + " sélectionnée" + pluriel;
     });
 }
-// ===== Exercice C : la première icône grossit au survol =====
-image1.addEventListener('mouseover', function () {
-    image1.style.width = '48px';
+
+// ===== La première icône grossit au survol =====
+premiereImage.addEventListener("mouseover", function () {
+    premiereImage.style.width = "48px";
 });
 
-image1.addEventListener('mouseout', function () {
-    image1.style.width = '24px';
+premiereImage.addEventListener("mouseout", function () {
+    premiereImage.style.width = "24px";
 });
